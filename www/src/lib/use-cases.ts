@@ -10,11 +10,11 @@ export interface UseCase {
 export const useCases: UseCase[] = [
   {
     slug: 'backup-github-repositories',
-    title: 'Backup GitHub Repositories',
+    title: '返回up GitHub 仓库列表',
     summary: 'Continuously mirror GitHub repositories into self-hosted Gitea so your side projects stay safe even when GitHub hiccups.',
     painPoint: 'Homelabbers rely on GitHub availability but want local backups that preserve history, metadata, and LFS assets.',
     outcome: 'Automated syncs capture full repository history, metadata, and file storage so you always have an up-to-date local copy.',
-    tags: ['Redundancy', 'Continuous Sync', 'Homelab'],
+    tags: ['Redundancy', 'Continuous 同步', 'Homelab'],
   },
   {
     slug: 'deploy-with-helm-chart',
@@ -34,11 +34,11 @@ export const useCases: UseCase[] = [
   },
   {
     slug: 'sync-github-to-self-hosted-gitea',
-    title: 'Sync GitHub to Self-Hosted Gitea',
+    title: '同步 GitHub to Self-Hosted Gitea',
     summary: 'Run continuous mirrors so your homelab Gitea instance stays in lockstep with GitHub without manual pulls.',
     painPoint: 'Tinkerers want to keep a local Gitea in sync but `git pull --mirror` cron jobs break on metadata and new repos.',
-    outcome: 'Gitea Mirror auto-discovers repos, syncs metadata, and respects intervals so your LAN copy matches upstream every hour.',
-    tags: ['Continuous Sync', 'Self-Hosted', 'Homelab'],
+    outcome: 'Gitea 镜像 auto-discovers repos, syncs metadata, and respects intervals so your LAN copy matches upstream every hour.',
+    tags: ['Continuous 同步', 'Self-Hosted', 'Homelab'],
   },
   {
     slug: 'preserve-github-history',
@@ -50,16 +50,16 @@ export const useCases: UseCase[] = [
   },
   {
     slug: 'github-backup-automation',
-    title: 'Automate GitHub Backups',
+    title: 'Automate GitHub 返回ups',
     summary: 'Replace brittle scripts with policy-driven schedules, health checks, and alerts that keep your Git backups honest.',
     painPoint: 'Cron jobs and shell scripts fail silently, leaving you with stale mirrors when you need a restore most.',
-    outcome: 'Gitea Mirror tracks sync status, retries failures, and exposes health endpoints so you can trust every backup window.',
+    outcome: 'Gitea 镜像 tracks sync status, retries failures, and exposes health endpoints so you can trust every backup window.',
     tags: ['Automation', 'Observability', 'Homelab'],
   },
   {
     slug: 'starred-repos-collection',
     title: 'Build a Starred Repo Collection',
-    summary: 'Mirror starred GitHub projects into your own Gitea library so favorites stay browsable even when upstream disappears.',
+    summary: '镜像 starred GitHub projects into your own Gitea library so favorites stay browsable even when upstream disappears.',
     painPoint: 'Curators star dozens of repos but lose them when owners delete or rename, and there’s no offline copy.',
     outcome: 'The starred collector funnels every star into a dedicated Gitea org with metadata intact for long-term tinkering.',
     tags: ['Curation', 'Automation', 'Homelab'],

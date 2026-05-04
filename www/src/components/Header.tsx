@@ -23,44 +23,44 @@ export function Header() {
 
   return (
     <header
-      className={`fixed left-0 right-0 z-50 transition-all duration-300 ${
+      class名称={`fixed left-0 right-0 z-50 transition-all duration-300 ${
         isScrolled ? 'backdrop-blur-lg bg-background/80 border-b shadow-sm' : 'bg-background/50'
       }`}
       style={{ top: 'var(--promo-banner-height, 0px)' }}
     >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-16">
+      <div class名称="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class名称="flex items-center justify-between h-16">
           {/* Logo */}
-          <a href="/" className="flex items-center gap-2 group">
+          <a href="/" class名称="flex items-center gap-2 group">
             <img
               src="/assets/logo.png"
-              alt="Gitea Mirror Logo"
-              className="w-7 h-6 md:w-10 md:h-8"
+              alt="Gitea 镜像 Logo"
+              class名称="w-7 h-6 md:w-10 md:h-8"
             />
-            <span className="text-lg sm:text-xl font-bold">Gitea Mirror</span>
+            <span class名称="text-lg sm:text-xl font-bold">Gitea 镜像</span>
           </a>
 
           {/* Desktop Navigation */}
-          <nav className="hidden md:flex items-center gap-8">
+          <nav class名称="hidden md:flex items-center gap-8">
             {navLinks.map((link) => (
               <a 
                 key={link.href}
                 href={link.href} 
-                className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors"
+                class名称="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors"
               >
                 {link.label}
               </a>
             ))}
           </nav>
 
-          {/* Desktop Actions */}
-          <div className="hidden md:flex items-center gap-4">
+          {/* Desktop 操作 */}
+          <div class名称="hidden md:flex items-center gap-4">
             <ThemeToggle />
             <GitHubButton />
           </div>
 
-          {/* Mobile Actions */}
-          <div className="flex md:hidden items-center gap-3">
+          {/* Mobile 操作 */}
+          <div class名称="flex md:hidden items-center gap-3">
             <GitHubButton />
             <ThemeToggle />
           </div>

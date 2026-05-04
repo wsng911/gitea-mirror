@@ -41,18 +41,18 @@ const Button = React.forwardRef<
     VariantProps<typeof buttonVariants> & {
       asChild?: boolean
     }
->(({ className, variant, size, asChild = false, ...props }, ref) => {
+>(({ class名称, variant, size, asChild = false, ...props }, ref) => {
   const Comp = asChild ? Slot : "button"
 
   return (
     <Comp
       data-slot="button"
-      className={cn(buttonVariants({ variant, size, className }))}
+      class名称={cn(buttonVariants({ variant, size, class名称 }))}
       ref={ref}
       {...props}
     />
   )
 })
-Button.displayName = "Button"
+Button.display名称 = "Button"
 
 export { Button, buttonVariants }

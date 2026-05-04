@@ -31,28 +31,28 @@ export function GitHubStats() {
 
   if (loading) {
     return (
-      <div className="flex flex-wrap items-center justify-center gap-4 sm:gap-6 md:gap-8 mb-6 sm:mb-8 text-white/80 text-sm sm:text-base">
-        <div className="flex items-center gap-2">
-          <Star className="w-4 h-4 sm:w-5 sm:h-5" />
-          <span className="font-semibold">Loading...</span>
+      <div class名称="flex flex-wrap items-center justify-center gap-4 sm:gap-6 md:gap-8 mb-6 sm:mb-8 text-white/80 text-sm sm:text-base">
+        <div class名称="flex items-center gap-2">
+          <Star class名称="w-4 h-4 sm:w-5 sm:h-5" />
+          <span class名称="font-semibold">加载中...</span>
         </div>
       </div>
     );
   }
 
   return (
-    <div className="flex flex-wrap items-center justify-center gap-4 sm:gap-6 md:gap-8 mb-6 sm:mb-8 text-foreground text-sm sm:text-base">
-      <div className="flex items-center gap-2">
-        <Star className="w-4 h-4 sm:w-5 sm:h-5" />
-        <span className="font-semibold">{stats?.stargazers_count || 0} Stars</span>
+    <div class名称="flex flex-wrap items-center justify-center gap-4 sm:gap-6 md:gap-8 mb-6 sm:mb-8 text-foreground text-sm sm:text-base">
+      <div class名称="flex items-center gap-2">
+        <Star class名称="w-4 h-4 sm:w-5 sm:h-5" />
+        <span class名称="font-semibold">{stats?.stargazers_count || 0} Stars</span>
       </div>
-      <div className="flex items-center gap-2">
-        <GitFork className="w-4 h-4 sm:w-5 sm:h-5" />
-        <span className="font-semibold">{stats?.forks_count || 0} Forks</span>
+      <div class名称="flex items-center gap-2">
+        <GitFork class名称="w-4 h-4 sm:w-5 sm:h-5" />
+        <span class名称="font-semibold">{stats?.forks_count || 0} Forks</span>
       </div>
-      <div className="flex items-center gap-2">
-        <Users className="w-4 h-4 sm:w-5 sm:h-5" />
-        <span className="font-semibold">Active Community</span>
+      <div class名称="flex items-center gap-2">
+        <Users class名称="w-4 h-4 sm:w-5 sm:h-5" />
+        <span class名称="font-semibold">Active Community</span>
       </div>
     </div>
   );

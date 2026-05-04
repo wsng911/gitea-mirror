@@ -130,5 +130,6 @@
     "tsx": "^4.21.0",
     "vitest": "^4.1.0"
   },
-  "packageManager": "bun@1.3.10"
+  "packageManager": "bun@1.3.10",
+  "description": "Gitea 仓库自动镜像同步工具"
 }
